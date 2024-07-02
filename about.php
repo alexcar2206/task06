@@ -14,7 +14,7 @@
     include 'Person.php';
 
     // Creamos otro objeto de la clase Person y mostramos un mensaje
-    $person = new Person('Jane Smith');
+    $person = new Person('Carlos');
     echo '<p>Meet ' . $person->getName() . ', another member of our 
 team!</p>';
     ?>
