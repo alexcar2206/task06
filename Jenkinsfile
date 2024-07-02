@@ -10,8 +10,7 @@ pipeline {
         stage('Deploy to Apache') {
             steps {
                 script {
-                    // Copia los archivos del repositorio a la carpeta de 
-Apache
+                    // Copia los archivos del repositorio a la carpeta de Apache
                     sh "cp -r * ${APACHE_ROOT}"
                 }
             }
